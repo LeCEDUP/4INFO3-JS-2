@@ -10,7 +10,7 @@ function verificarStatusAluno(aluno) {
     return `${aluno.nome}: ${status}`;
 }
 
-const aluno1 = { nome: "Maria", nota: 8.5 };
+const aluno1 = { nome: "Cecilia", nota: 8.5 };
 const aluno2 = { nome: "João", nota: 6.0 };
 const aluno3 = { nome: "Ana", nota: 4.0 };
 
