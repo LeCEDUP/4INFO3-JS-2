@@ -6,7 +6,7 @@ Para solucionar estes exercícios, propor melhorias ou adicionar novos exercíci
 
 1.  **Clone o Repositório**: No seu terminal, clone o repositório para a sua máquina local:
     ```bash
-    git clone https://github.com/LeCEDUP/JS-basico.git
+    git clone https://github.com/LeCEDUP/4INFO3-JS-2.git
     ```
 
 2.  **Crie uma Nova Branch**: Navegue até o diretório do projeto e crie uma nova branch para suas alterações:
